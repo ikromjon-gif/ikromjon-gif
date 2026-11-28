@@ -1,102 +1,73 @@
-# Hi, I'm Ikromjon 👋
+<div align="center">
 
-### AI/ML Engineer | Computer Vision | Deep Learning | Applied ML
+# Ikromjon Tojiboev
 
-I build practical AI systems that move from model development and experimentation to usable applications and deployment.
+### AI Engineer · Machine Learning · Applied AI
 
-My strongest areas are **computer vision, deep learning, applied machine learning, speech AI, and ML evaluation**.
+I build practical AI systems across **Generative AI, computer vision, deep learning, speech AI, and predictive analytics** — from research and experimentation to usable applications.
 
----
+[GitHub](https://github.com/ikromjon-gif) · [LinkedIn](https://www.linkedin.com/in/ikrombek-tojiboyev/) · [Portfolio](https://github.com/ikromjon-gif/My-portfoliyo)
 
-## ⭐ Featured Projects
-
-### 🌱 Ekinly AI
-**Deep Learning · Computer Vision · Plant Disease Classification**
-
-Hybrid **MobileNetV2 + EfficientNetB0** feature-fusion model for 38-class plant disease classification using PlantVillage. Includes selective fine-tuning, evaluation, Gradio application, and Hugging Face deployment.
-
-**Key result:** 98.90% validation accuracy on the documented PlantVillage evaluation setup.
-
-🔗 https://github.com/ikromjon-gif/Ekinly-AI
-
-### ⚽ Kuzatuv AI
-**Computer Vision · YOLO11 · ByteTrack · Sports Analytics**
-
-Video-based football analytics pipeline covering object detection, multi-object tracking, jersey/team classification, camera-motion estimation, trajectories, and player-motion statistics.
-
-🔗 https://github.com/ikromjon-gif/Kuzatuv-AI
-
-### 📈 AOROA Labs — ML Analytics
-**Customer Segmentation · Time-Series Forecasting · Reproducible ML**
-
-End-to-end e-commerce analytics pipeline with customer segmentation, chronological rolling validation, forecasting model comparison, reproducibility checks, and business experimentation design.
-
-**Key result:** Trend + Weekday + Fourier achieved 8.526% MAPE in the documented rolling-validation evaluation.
-
-🔗 https://github.com/ikromjon-gif/AOROA-Labs-AI-ML-Assignment
-
-### 🔎 DeepResearch Agent
-**LLM Applications · RAG · Research Automation**
-
-Multilingual research assistant for PDF/TXT analysis, DDGS web search, evidence synthesis, and cited reports. Stack: **Python, Streamlit, FastAPI, LangGraph, LangChain, DeepSeek, ChromaDB, pypdf, HTTPX, BeautifulSoup4**. Deployed on Streamlit Cloud + Render.
-
-🔗 Frontend: https://github.com/ikromjon-gif/Deepresearch-agent  
-🔗 Backend API: https://github.com/ikromjon-gif/deepresearch-agent-api  
-🚀 Demo: https://deepresearch-agent-fmtiypqkmeago2zzqhdn2p.streamlit.app
-
-### 🎙️ AI Voice Studio
-**Speech AI · TTS · ASR · Multilingual AI**
-
-Multilingual speech application supporting Uzbek, English, and Korean with Hugging Face MMS TTS, Whisper Large V3 Turbo, audio enhancement, lazy model loading, and Hugging Face deployment.
-
-🔗 https://github.com/ikromjon-gif/Ai-voice-studio
+</div>
 
 ---
 
-## 🧠 Core Skills
+## Focus
 
-**Machine Learning:** Python · Scikit-learn · Pandas · NumPy · Feature Engineering · Model Evaluation
+- **Applied AI & LLM systems** — document intelligence, research workflows, RAG, retrieval and LLM orchestration.
+- **Machine Learning & Deep Learning** — model development, transfer learning, fine-tuning, evaluation and reproducibility.
+- **Computer Vision** — image classification, object detection, multi-object tracking and video analytics.
+- **Speech AI** — multilingual text-to-speech, speech recognition and audio processing.
+- **Predictive Analytics** — customer segmentation, time-series forecasting and evidence-based business analysis.
 
-**Deep Learning:** TensorFlow · Keras · PyTorch · Transfer Learning · Fine-tuning · CNN
+## Selected projects
 
-**Computer Vision:** YOLO11 · OpenCV · ByteTrack · Image Classification · Object Tracking
+| Project | What it demonstrates | Evidence |
+|---|---|---|
+| [DeepResearch Agent](https://deepresearch-agent-fmtiypqkmeago2zzqhdn2p.streamlit.app) | Multilingual document and web research assistant; LangGraph workflow orchestration, optional ChromaDB retrieval, evidence synthesis and cited reports. | [Live demo](https://deepresearch-agent-fmtiypqkmeago2zzqhdn2p.streamlit.app) · Source repositories are private |
+| [Ekinly AI](https://github.com/ikromjon-gif/Ekinly-AI) | Hybrid MobileNetV2 + EfficientNetB0 feature-fusion research for 38-class plant disease classification. | **98.90% validation accuracy**, **98.39% macro F1** on the documented PlantVillage validation setup · [Live demo](https://huggingface.co/spaces/IKROMJON01/Ekinly-Ai) |
+| [Kuzatuv AI](https://github.com/ikromjon-gif/Kuzatuv-AI) | Football video analytics using YOLO11, ByteTrack, jersey-colour heuristics and camera-motion compensation. | Batch video-processing prototype; motion values are relative pixel metrics, not real-world speed |
+| [AOROA Labs — AI/ML Assignment](https://github.com/ikromjon-gif/AOROA-Labs-AI-ML-Assignment) | E-commerce EDA, customer segmentation, chronological rolling validation and forecasting model comparison. | **72,573 transactions · 800 users · 8.526% MAPE** for the selected Trend + Weekday + Fourier model |
+| [AI Voice Studio](https://github.com/ikromjon-gif/Ai-voice-studio) | Multilingual TTS and ASR for Uzbek, English and Korean, plus audio enhancement and resource-aware model loading. | [Live demo](https://huggingface.co/spaces/IKROMJON01/AI-voice-Studio) |
 
-**LLM Applications:** LangChain · RAG · ChromaDB · Prompt Engineering · FastAPI · REST APIs
+## Technical toolkit
 
-**Speech AI:** Whisper · TTS · ASR · Transformers · Audio Processing
+**Languages & data**  
+Python · SQL · Pandas · NumPy · JavaScript · TypeScript
 
-**Data & Forecasting:** EDA · K-Means · Time Series · Fourier Features · Rolling Backtesting
+**Machine Learning**  
+Scikit-learn · TensorFlow · Keras · PyTorch · Feature Engineering · Transfer Learning · Fine-tuning · Model Evaluation
 
-**Deployment:** FastAPI · Gradio · Docker · Hugging Face Spaces · Streamlit · Render
+**Generative AI & retrieval**  
+LLM APIs · LangChain · LangGraph · RAG · ChromaDB · Prompt Engineering · Document Processing
 
-**Engineering:** Git · GitHub · Linux · Google Colab
+**Computer Vision & speech**  
+YOLO11 · OpenCV · ByteTrack · Whisper · Transformers · TTS · ASR · Audio Processing
 
----
+**Backend & deployment**  
+FastAPI · REST APIs · PostgreSQL · Docker · Git · GitHub · Gradio · Streamlit · Hugging Face Spaces · Render
 
-## 🔬 Research Interests
+## Engineering experience
 
-- Applied Deep Learning
-- Computer Vision
-- Plant Disease Classification
-- Sports Computer Vision
-- Speech & Multilingual AI
-- Predictive Analytics
-- Model Evaluation & Reproducibility
-- AI for Real-World Applications
+I have also worked on **RankUp**, a multilingual ranking and marketplace product, contributing across a Next.js/TypeScript frontend and a FastAPI/PostgreSQL backend. The work has included API integration, authentication and authorization, database-backed ranking features, moderation workflows, rate limiting, and security/testing improvements. The repositories are private, so this is presented as project experience rather than a public code sample.
 
----
+## Research & education
 
-## 🎓 Education
-
-**M.S. Computer Engineering — Chonnam National University**
-
+**M.S. in Computer Engineering** — Chonnam National University, Republic of Korea  
 Research focus: hybrid deep learning and computer vision for plant disease classification.
 
+Research project: *Hybrid Deep Learning Framework for Plant Disease Classification Using MobileNetV2 and EfficientNetB0 Feature Fusion.*
+
+## Current direction
+
+Deepening my work in **Applied AI and Machine Learning Engineering**, especially reliable LLM applications, retrieval systems, model evaluation, and practical AI products.
+
 ---
 
-## 📫 Connect
+<div align="center">
 
-- GitHub: https://github.com/ikromjon-gif
-- LinkedIn: https://www.linkedin.com/in/ikrombek-tojiboyev/
+**Building useful AI, measuring what matters, and documenting the engineering behind it.**
 
-> **Building practical AI systems with measurable results.**
+[Connect on LinkedIn](https://www.linkedin.com/in/ikrombek-tojiboyev/) · [Explore repositories](https://github.com/ikromjon-gif?tab=repositories)
+
+</div>
