@@ -151,11 +151,7 @@ Hospital information systems support and digital healthcare workflows.
 
 <div align="center">
 
-| 👁️ Computer Vision | 🧠 Deep Learning | 🤖 LLMs & Multi-Agent Systems |
-|:---:|:---:|:---:|
-| Image understanding, detection & tracking | Hybrid architectures, transfer learning & fine-tuning | RAG, research agents & workflow orchestration |
-| 🏥 Healthcare AI | 🎙️ Speech AI | 📈 Applied Machine Learning |
-| Digital healthcare workflows & AI applications | Multilingual speech and audio systems | Forecasting, evaluation & data-driven solutions |
+<img src="./assets/research-interests.svg" width="100%" alt="Research interests map connecting computer vision, deep learning, LLMs and multi-agent systems, healthcare AI, speech AI, and applied machine learning" />
 
 </div>
 
