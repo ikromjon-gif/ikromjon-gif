@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Ikromjon's research interests</title>
+<desc id="desc">A central AI research node connected to six areas: computer vision, deep learning, LLMs and multi-agent systems, healthcare AI, speech AI, and applied machine learning.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eef5ff"/></linearGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0f172a" flood-opacity=".10"/></filter>
+  <style>
+    .heading{font:700 23px Arial,sans-serif;fill:#0f172a}.sub{font:13px Arial,sans-serif;fill:#64748b}
+    .node{fill:#fff;stroke:#dbe5f2;stroke-width:1.5;filter:url(#shadow)}
+    .label{font:700 17px Arial,sans-serif;fill:#172554}.desc{font:13px Arial,sans-serif;fill:#64748b}
+    .line{fill:none;stroke:#93c5fd;stroke-width:2.5;stroke-linecap:round}
+    .dot{fill:#38bdf8;stroke:#fff;stroke-width:3}
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="498" rx="24" fill="url(#bg)" stroke="#dbeafe"/>
+<text x="600" y="45" text-anchor="middle" class="heading">RESEARCH INTERESTS</text>
+<text x="600" y="68" text-anchor="middle" class="sub">Connecting intelligent systems, learning methods and real-world applications</text>
+<g class="line">
+  <path d="M600 250 L245 150"/><path d="M600 250 L600 132"/><path d="M600 250 L955 150"/>
+  <path d="M600 250 L245 365"/><path d="M600 250 L600 392"/><path d="M600 250 L955 365"/>
+</g>
+<g>
+  <circle class="dot" cx="245" cy="150" r="7"/><circle class="dot" cx="600" cy="132" r="7"/><circle class="dot" cx="955" cy="150" r="7"/>
+  <circle class="dot" cx="245" cy="365" r="7"/><circle class="dot" cx="600" cy="392" r="7"/><circle class="dot" cx="955" cy="365" r="7"/>
+</g>
+<g filter="url(#shadow)">
+  <rect class="node" x="55" y="105" width="380" height="90" rx="16"/>
+  <rect class="node" x="410" y="85" width="380" height="90" rx="16"/>
+  <rect class="node" x="765" y="105" width="380" height="90" rx="16"/>
+  <rect class="node" x="55" y="320" width="380" height="90" rx="16"/>
+  <rect class="node" x="410" y="365" width="380" height="90" rx="16"/>
+  <rect class="node" x="765" y="320" width="380" height="90" rx="16"/>
+</g>
+<g text-anchor="middle">
+  <text x="245" y="143" class="label">👁  Computer Vision</text><text x="245" y="168" class="desc">Image understanding · detection · tracking</text>
+  <text x="600" y="123" class="label">🧠  Deep Learning</text><text x="600" y="148" class="desc">Hybrid models · transfer learning · fine-tuning</text>
+  <text x="955" y="143" class="label">🤖  LLMs &amp; Multi-Agent Systems</text><text x="955" y="168" class="desc">RAG · research agents · workflow orchestration</text>
+  <text x="245" y="358" class="label">🏥  Healthcare AI</text><text x="245" y="383" class="desc">Digital health workflows · applied AI</text>
+  <text x="600" y="403" class="label">🎙  Speech AI</text><text x="600" y="428" class="desc">Multilingual speech · audio intelligence</text>
+  <text x="955" y="358" class="label">📈  Applied Machine Learning</text><text x="955" y="383" class="desc">Forecasting · evaluation · predictive analytics</text>
+</g>
+<circle cx="600" cy="250" r="65" fill="url(#core)" stroke="#fff" stroke-width="6" filter="url(#shadow)"/>
+<text x="600" y="244" text-anchor="middle" font="700 18px Arial,sans-serif" fill="#fff">IKROMJON</text>
+<text x="600" y="268" text-anchor="middle" font="12px Arial,sans-serif" fill="#e0f2fe">AI RESEARCH</text>
+</svg>
