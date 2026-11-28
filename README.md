@@ -49,7 +49,7 @@ Hybrid MobileNetV2 + EfficientNetB0 feature fusion across 38 PlantVillage classe
 ### 🔎 DeepResearch Agent
 **Multilingual research assistant**
 
-Analyzes documents and web evidence, with LangGraph workflow orchestration, optional ChromaDB retrieval, and cited reports.
+Multi-agent research workflow using LangGraph, RAG with ChromaDB, web search and citation-backed reports in Uzbek, English, Korean and Russian.
 
 [Live demo](https://deepresearch-agent-fmtiypqkmeago2zzqhdn2p.streamlit.app)
 
@@ -79,7 +79,7 @@ EDA, segmentation and time-series forecasting on transaction data.
 
 - **72,573** transactions
 - **800** users
-- **8.526%** MAPE for selected Trend + Weekday + Fourier model
+- **8.53%** MAPE for selected Fourier model
 
 [Source code](https://github.com/ikromjon-gif/AOROA-Labs-AI-ML-Assignment)
 
@@ -99,15 +99,75 @@ TTS and ASR for Uzbek, English and Korean, with audio enhancement and resource-a
 <td width="50%" valign="top">
 
 ### 🏢 RankUp
-**Marketplace & ranking platform**
+**Business ranking & advertising platform**
 
-Contributions across a Next.js / TypeScript frontend and FastAPI / PostgreSQL backend: API integration, auth, ranking, moderation, rate limiting and security/testing improvements.
+Full-stack project experience across Next.js / TypeScript and FastAPI / PostgreSQL, including API integration, authentication, ranking, moderation, rate limiting and security/testing improvements.
 
-<sub>Private project; presented as engineering experience.</sub>
+[Project website](https://www.rankup.uz)
 
 </td>
 </tr>
 </table>
+
+## About me
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Academic background
+
+**M.S. Computer Engineering**  
+Chonnam National University, South Korea  
+Sep 2024 – Aug 2026 · **GPA 4.5 / 4.5**
+
+**B.S. Cybersecurity & Information Security**  
+Tashkent University of Information Technologies  
+Sep 2018 – Sep 2022 · **GPA 4.0 / 4.5**
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 Professional journey
+
+**AI/ML Intern — CodeAlpha**  
+Jul 2026 · Remote  
+YOLO detection and tracking, AI chatbot, multilingual translation and AI music-generation prototype.
+
+**IT Specialist — Tashkent State Medical University**  
+Jun 2022 – Aug 2024  
+HEMIS and electronic-document systems, IT operations and user support.
+
+**Healthcare IT / HIS Support**  
+Chinor Medical Clinic · Feb–Jul 2024  
+K Mediwell · Nov 2023–Jan 2024  
+Hospital information systems support and digital healthcare workflows.
+
+</td>
+</tr>
+</table>
+
+### 🔬 Research interests
+
+<div align="center">
+
+| 👁️ Computer Vision | 🧠 Deep Learning | 🤖 LLMs & Multi-Agent Systems |
+|:---:|:---:|:---:|
+| Image understanding, detection & tracking | Hybrid architectures, transfer learning & fine-tuning | RAG, research agents & workflow orchestration |
+| 🏥 Healthcare AI | 🎙️ Speech AI | 📈 Applied Machine Learning |
+| Digital healthcare workflows & AI applications | Multilingual speech and audio systems | Forecasting, evaluation & data-driven solutions |
+
+</div>
+
+### 🏅 Publication & recognition
+
+- **KCI-indexed research article:** *Fine-Tuned Hybrid Deep Learning Framework for Plant Disease Classification Using MobileNetV2 and EfficientNetB0 Feature Fusion* — Asia-Pacific Convergence Research Exchange Journal (APJCRI), Vol. 12, No. 9, September 2026. [View publication](https://apjcriweb.org/content/vol12no9/25.html)
+- **Medal for Outstanding Performance (2024)** — IT Center, Tashkent State Medical University, in recognition of performance and contribution.
+
+### 🌐 Languages
+
+- **English:** IELTS 5.5 (August 2024)
+- **Korean:** Conversational / daily communication
 
 ## Tech stack
 
@@ -155,14 +215,6 @@ Contributions across a Next.js / TypeScript frontend and FastAPI / PostgreSQL ba
 <img width="90%" src="https://streak-stats.demolab.com?user=ikromjon-gif&hide_border=true&theme=transparent&ring=2563EB&fire=0891B2&currStreakLabel=2563EB" alt="GitHub contribution streak" />
 
 </div>
-
-## Research & education
-
-**M.S. in Computer Engineering** — Chonnam National University, Republic of Korea
-
-Research focus: hybrid deep learning and computer vision for plant disease classification.
-
-*Research project: Fine-Tuned Hybrid Deep Learning Framework for Plant Disease Classification Using MobileNetV2 and EfficientNetB0 Feature Fusion.*
 
 ---
 
